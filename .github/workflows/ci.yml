@@ -1,0 +1,19 @@
+name: CI
+
+# The same check can be run locally with the commands below. This workflow is the release check.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the hash of every file
+        run: sha256sum --check --strict SHA256SUMS
+
+      - name: Check that every data file has a hash
+        run: diff <(git ls-files data tests | sort) <(cut -c67- SHA256SUMS | sort)
