@@ -16,8 +16,8 @@ The authors have not reviewed or endorsed this project. This repository grants n
 their data; the rights stay with them.
 
 What each file holds, and its limits, is in
-[`DATASETS.md`](https://github.com/Raikuro/fbf-core/blob/main/DATASETS.md) of `fbf-core`. The
-`*.provenance.json` files next to the series give their dates, number of observations, and hash.
+[`DATASETS.md`](https://github.com/Raikuro/fbf-core/blob/main/DATASETS.md) of `fbf-core`. Most
+series have a `*.provenance.json` file next to them, with their source, number of observations, and hash.
 
 ## How to get it
 
@@ -30,4 +30,4 @@ To check a copy of this repository: `sha256sum --check SHA256SUMS`.
 
 Each version is a tag, `v1`, `v2`, and so on. A published tag never changes. To publish a version,
 change the files, their provenance, and `SHA256SUMS`, and add a new tag; then update the version
-and the hashes in `fbf-core`.
+in `fbf-core`, with the hashes and the values that its provenance tests expect.
