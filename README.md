@@ -1,14 +1,16 @@
 # fbf-data
 
 Research data used by the studies and tests of [`fbf-core`](https://github.com/Raikuro/fbf-core).
-It is third-party material, kept apart from the code.
+It is third-party material, kept apart from the code. This repository holds data files and no program: a
+checkout of `fbf-core` downloads them.
 
 ## Where the data comes from
 
-- The monthly series of returns, inflation, and CAPE, the federal funds rate to 2021-12, and the
-  Part 52 scenarios were compiled by Karsten Jeske ("Big ERN"), the author of the
-  [Safe Withdrawal Rate Series](https://earlyretirementnow.com/).
-- The Shiller CAPE comes from the work of [Robert Shiller](http://www.econ.yale.edu/~shiller/data.htm).
+- The monthly series of returns, inflation, and CAPE, the federal funds rate to 2021-12 (before
+  1954-07, a short-term yield), and the Part 52 scenarios were compiled by Karsten Jeske ("Big ERN"),
+  the author of the [Safe Withdrawal Rate Series](https://earlyretirementnow.com/).
+- CAPE is the measure of [Robert Shiller](http://www.econ.yale.edu/~shiller/data.htm). His files give it
+  from 1881, and the origin of the earlier values is not known.
 - The federal funds rate from 2022-01 on is the [FEDFUNDS](https://fred.stlouisfed.org/series/FEDFUNDS)
   series of FRED, Federal Reserve Bank of St. Louis.
 
