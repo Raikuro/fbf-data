@@ -1,0 +1,8 @@
+{
+  "schema_version": "3.0",
+  "description": "Monthly consumer price index level for the studies of Parts 1, 2, and 3 with the data of their date.",
+  "source": "CPIAUCNS of FRED, without seasonal adjustment, from 1947-01 on, as published on 2016-10-20; data/inputs/ern/cpi.csv before, which has the same values as CPIAUCNS since 1913.",
+  "observation_count": 1749,
+  "date_range": "1871-01-01 to 2016-09-01",
+  "artifact_sha256": "9dc0273df5b4af4f1a9ba55892904c0b6b3c6c5ad02f44ab1653ad478f55e4c1"
+}

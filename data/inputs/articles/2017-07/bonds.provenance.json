@@ -1,0 +1,10 @@
+{
+  "schema_version": "3.0",
+  "description": "Monthly 10-year bond total-return real returns for the studies of Parts 19 and 20. A reconstruction: the original data of the article is not available.",
+  "source": "data/inputs/ern/bond_10y_tr_real.csv, replaced where it has a value by column bond of tests/fixtures/ern/author_returns_2022.csv, and deflated again with cpi.csv of this directory.",
+  "calculation": "(1 + real_return[t]) * (old_cpi[t] / old_cpi[t-1]) / (cpi[t] / cpi[t-1]) - 1, rounded to 12 decimals; the return as it is where both inflations are equal",
+  "old_cpi": "data/inputs/ern/cpi.csv",
+  "observation_count": 1758,
+  "date_range": "1871-02-01 to 2017-07-01",
+  "artifact_sha256": "023652f2de0fa1b2898a44ffa6ceb99f848df7c471c021efa3261c6d5ef5dc5b"
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": "3.0",
+  "description": "Monthly consumer price index level for the studies of Part 42 with the data of their date.",
+  "source": "CPIAUCSL of FRED, seasonally adjusted, as published on 2021-01-12, from 2019-05 on; data/inputs/ern/cpi.csv before. 2020-12 repeats 2020-11, because its value was published on 2021-01-13, the day of the article.",
+  "observation_count": 1800,
+  "date_range": "1871-01-01 to 2020-12-01",
+  "artifact_sha256": "c0fc0461687aa78423f11be227919d01579f6a9f7520bc33225444a07b8e0474"
+}

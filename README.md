@@ -14,6 +14,13 @@ checkout of `fbf-core` downloads them.
 - The federal funds rate from 2022-01 on is the [FEDFUNDS](https://fred.stlouisfed.org/series/FEDFUNDS)
   series of FRED, Federal Reserve Bank of St. Louis.
 
+- The data of the articles, in `data/inputs/articles/<last month>/`, is a reconstruction of the data that the
+  author had when each one was published: the author's returns of 2022, deflated with the consumer price index
+  of that date. The index is
+  [CPIAUCNS](https://alfred.stlouisfed.org/series?seid=CPIAUCNS) or
+  [CPIAUCSL](https://alfred.stlouisfed.org/series?seid=CPIAUCSL) of ALFRED, Federal Reserve Bank of St. Louis, whose
+  source is the U.S. Bureau of Labor Statistics. The original files of the author are not available.
+
 The authors have not reviewed or endorsed this project. This repository grants no license over
 their data; the rights stay with them.
 

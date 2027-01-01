@@ -1,0 +1,32 @@
+{
+  "schema_version": "3.0",
+  "description": "Monthly 10-year bond total-return real returns for the studies of Part 42. A reconstruction: the original data of the article is not available.",
+  "source": "data/inputs/ern/bond_10y_tr_real.csv, replaced where it has a value by column bond of tests/fixtures/ern/author_returns_2022.csv, and deflated again with cpi.csv of this directory.",
+  "calculation": "(1 + real_return[t]) * (old_cpi[t] / old_cpi[t-1]) / (cpi[t] / cpi[t-1]) - 1, rounded to 12 decimals; the return as it is where both inflations are equal",
+  "old_cpi": "data/inputs/ern/cpi.csv; from 2019-05 on, CPIAUCSL as published by 2021-02-15, with which the author deflated those months",
+  "old_cpi_values": {
+    "2019-05": "255.371",
+    "2019-06": "255.423",
+    "2019-07": "255.925",
+    "2019-08": "256.118",
+    "2019-09": "256.532",
+    "2019-10": "257.387",
+    "2019-11": "257.989",
+    "2019-12": "258.203",
+    "2020-01": "258.687",
+    "2020-02": "258.824",
+    "2020-03": "257.989",
+    "2020-04": "256.192",
+    "2020-05": "255.942",
+    "2020-06": "257.282",
+    "2020-07": "258.604",
+    "2020-08": "259.511",
+    "2020-09": "260.149",
+    "2020-10": "260.462",
+    "2020-11": "260.927",
+    "2020-12": "261.560"
+  },
+  "observation_count": 1799,
+  "date_range": "1871-02-01 to 2020-12-01",
+  "artifact_sha256": "43aaf72703980b74fb867f180278ec9d86f1f5128def92c2cf8abc4331ef15fd"
+}
